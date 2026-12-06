@@ -1,0 +1,9 @@
+name = "encrypt-x-api"
+main = "worker.js"
+compatibility_date = "2026-12-06"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+MAX_SCRIPT_BYTES = "512000"
+ALLOWED_ORIGIN = "*"
+DEBUG_ERRORS = "false"
